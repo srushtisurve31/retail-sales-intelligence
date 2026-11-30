@@ -21,6 +21,7 @@ Retail Sales Intelligence is a data analytics project focused on analyzing retai
 
  `retail_analysis.sql` | SQL queries for business analysis 
  `retail_sales_clean.csv` | Cleaned retail sales dataset 
+ 
  `retail_sales_intelligence.pbix` | Interactive Power BI dashboard
 
  # Key Analysis Areas
